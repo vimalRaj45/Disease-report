@@ -1,0 +1,46 @@
+<!-- ── LOGIN PAGE ─────────────────────────── -->
+<div id="login-page">
+  <div class="login-grid"></div>
+  <div class="login-box">
+    <div class="login-logo">
+      <div class="login-logo-icon">🧬</div>
+      <h1>Med<span>Graph</span></h1>
+    </div>
+    <p class="login-tagline">// HEALTHCARE KNOWLEDGE GRAPH SYSTEM</p>
+    <h2 id="login-title">Sign In to Continue</h2>
+    
+    <div class="form-group" id="fullname-group" style="display:none;">
+      <label>Full Name</label>
+      <input type="text" id="signup-fullname" placeholder="Enter your full name">
+    </div>
+
+    <div class="form-group">
+      <label>Username</label>
+      <input type="text" id="login-username" placeholder="Enter username" autocomplete="off">
+    </div>
+    
+    <div class="form-group">
+      <label>Password</label>
+      <input type="password" id="login-password" placeholder="Enter password">
+    </div>
+
+    <div class="form-group">
+      <label>Role</label>
+      <select id="login-role">
+        <option value="patient">👤 Patient</option>
+        <option value="doctor">🩺 Doctor</option>
+        <option value="admin">👑 Admin</option>
+        <option value="user">🧑‍💼 User (Staff)</option>
+      </select>
+    </div>
+
+    <button class="btn-primary" id="login-btn" onclick="doLogin()">Sign In →</button>
+    <button class="btn-primary" id="signup-btn" style="display:none;" onclick="doSignup()">Create Account →</button>
+
+    <p style="text-align:center; margin-top:20px; font-size:12px; color:var(--text3);" id="auth-toggle-msg">
+      Don't have an account? <a href="#" onclick="toggleAuth('signup')">Create one</a>
+    </p>
+
+    <div class="login-error" id="login-error"></div>
+  </div>
+</div>

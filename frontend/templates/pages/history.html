@@ -1,0 +1,16 @@
+<!-- HISTORY -->
+      <div class="page" id="page-history">
+        <div class="history-filters">
+          <select id="hist-patient-filter" class="filter-select" onchange="loadHistory()" style="width:220px;">
+            <option value="">All Patients</option>
+          </select>
+          <input type="text" id="hist-disease-filter" class="filter-select" placeholder="Filter by disease..."
+            style="padding:8px 14px;" oninput="loadHistory()">
+          <button class="btn-secondary" onclick="document.getElementById('hist-patient-filter').value='';document.getElementById('hist-disease-filter').value='';loadHistory()">
+            Clear Filters
+          </button>
+        </div>
+        <div id="history-list">
+          <div class="loading-overlay"><div class="spinner"></div> Loading history...</div>
+        </div>
+      </div>
